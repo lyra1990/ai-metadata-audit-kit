@@ -1,0 +1,34 @@
+{
+  "name": "ai-metadata-audit-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency lossless C2PA, EXIF, XMP, IPTC & PNG AI prompt inspector/stripper CLI + synthetic test fixtures for verifying browser-local metadata removal.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://aimetadatawipe.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lyra1990/ai-metadata-audit-kit.git"
+  },
+  "bin": {
+    "ai-metadata-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "fixtures": "node generate-fixtures.mjs",
+    "verify": "node verify-lossless.mjs",
+    "inspect": "node cli.mjs inspect",
+    "strip": "node cli.mjs strip"
+  },
+  "keywords": [
+    "c2pa",
+    "content-credentials",
+    "ai-metadata-remover",
+    "exif-remover",
+    "xmp",
+    "iptc",
+    "lossless",
+    "privacy",
+    "png",
+    "jpeg",
+    "webp"
+  ]
+}
